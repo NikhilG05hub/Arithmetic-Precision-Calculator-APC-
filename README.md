@@ -15,5 +15,3 @@ types (`int`, `long long`, `double`).
 ## Usage
     ./apc <operand1> <operator> <operand2>
     e.g. ./apc 123456789123456789 + 987654321987654321
-    ./apc <operand1> <operator> <operand2>
-    e.g. ./apc 123456789123456789 + 987654321987654321
